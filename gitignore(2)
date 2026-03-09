@@ -1,0 +1,12 @@
+# Never commit real secrets
+.env
+*.bak
+*.log
+
+# Real openclaw config with tokens
+# Only commit the example openclaw.json in this repo
+~/.openclaw/
+
+# Bash history
+.bash_history
+.bashrc

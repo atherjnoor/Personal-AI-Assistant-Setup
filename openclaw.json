@@ -1,0 +1,29 @@
+{
+  "$schema": "https://openclaw.ai/schema/config/2026.json",
+  "auth": {
+    "profiles": {
+      "google:default": {
+        "model": "google/gemini-3.1-pro-preview"
+      }
+    }
+  },
+  "gateway": {
+    "port": 18789,
+    "auth": {
+      "token": "REPLACE_WITH_YOUR_GATEWAY_TOKEN"
+    }
+  },
+  "channels": {
+    "telegram": {
+      "groupPolicy": "open",
+      "bots": {
+        "default": {
+          "token": "REPLACE_WITH_YOUR_TELEGRAM_BOT_TOKEN"
+        }
+      }
+    }
+  },
+  "workspace": {
+    "root": "~/.openclaw/workspace"
+  }
+}
